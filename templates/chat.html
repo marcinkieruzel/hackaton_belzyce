@@ -1,0 +1,14 @@
+{% extends 'base.html' %} {% block content %}
+
+<h1>Chat</h1>
+<form id="chatbot">
+  <div class="mb-3 form-field">
+    <div id="chat_content"></div>
+    <textarea id="chat_input" name="chat_input"></textarea>
+    <label for="chat_input">Prompt</label>
+  </div>
+  <button type="submit" class="btn-solid theme-primary">Wyślij</button>
+</form>
+
+<script id="chat_history" type="application/json">[]</script>
+{% endblock %}
